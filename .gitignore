@@ -1,0 +1,33 @@
+# Node modules
+**/node_modules/
+
+# Baileys auth session (NEVER commit this)
+baileys/auth/
+
+# Environment variables
+*.env
+.env.local
+.env.production
+.env.development
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code settings
+.vscode/
+
+# Build outputs (future dashboard)
+dist/
+build/
+
+# Temporary files
+*.tmp
+*.cache
